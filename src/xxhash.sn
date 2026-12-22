@@ -1,0 +1,4 @@
+// The root file of the xxhash package: the Arabic spellings of its modules.
+
+module xxh32 { ar: إكس_إكس_إتش32 };
+module xxh64 { ar: إكس_إكس_إتش64 };
