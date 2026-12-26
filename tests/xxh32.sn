@@ -1,7 +1,7 @@
 // XXH32 against the sanity vectors of xxHash v0.8.3:
 // tests/sanity_test_vectors.h, over the buffer that fillTestBuffer builds in
 // tests/sanity_test.c, with the seeds 0 and 2654435761.
-import std.debug.assert;
+import std.panicking;
 import xxhash.xxh32;
 
 // The top byte of a generator that starts at PRIME32 and is multiplied by
